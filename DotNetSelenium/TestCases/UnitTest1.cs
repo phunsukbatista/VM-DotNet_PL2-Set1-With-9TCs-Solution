@@ -28,8 +28,6 @@ namespace DotNetSelenium.TestCases
         private PatientPage patientPage;
         private IncentivePage incentivePage;
         private SettingsPage settingsPage;
-        private SubstorePage substorePage;
-        private ADTPage adtPage;
 
         [SetUp]
         public void Setup()
@@ -50,8 +48,6 @@ namespace DotNetSelenium.TestCases
             patientPage = new PatientPage(driver);
             incentivePage = new IncentivePage(driver);
             settingsPage = new SettingsPage(driver);
-            substorePage = new SubstorePage(driver);
-            adtPage = new ADTPage(driver);
 
             // Perform login before every test
             loginPage.PerformLogin();
